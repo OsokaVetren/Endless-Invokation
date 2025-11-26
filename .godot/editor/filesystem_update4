@@ -1,0 +1,8 @@
+res://assets/audio/bus.tres
+res://assets/scenes/main.tscn
+res://assets/scripts/main.gd
+res://assets/misc/main_menu.tres
+res://assets/scenes/ui/main_menu.tscn
+res://assets/scripts/globals/network_manager.gd
+res://assets/scenes/ui/player_row.tscn
+res://SteamGodotTemplate-af3750da805300be821bf2db5f9c66a1e83085e7/README.md
