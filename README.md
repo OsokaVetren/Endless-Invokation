@@ -1,2 +1,2 @@
 # Endless-Invokation
-Idk i hust have a stupid idea
+Idk i just have a stupid idea
